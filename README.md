@@ -1,200 +1,130 @@
-\# Sales Data Studio — 2026 Overview
+📊 Sales Data Studio — 2026 Overview
 
+An interactive sales analytics dashboard built using Microsoft Excel and Google Looker Studio (Data Studio) to analyze sales performance, revenue, profitability, regional trends, and order fulfillment in 2026.
 
+📌 Project Overview
 
-An interactive Excel-based sales analytics dashboard and structured dataset tracking 100 sales transactions across 2026. Designed as a lightweight, formula-driven Business Intelligence (BI) studio with dynamic KPIs, regional and category breakdowns, and automated calculations.
+The Sales Data Studio project provides a comprehensive overview of business sales data. It helps identify high-performing product categories, profitable products, regional sales trends, and order status distribution.
 
+The dashboard is designed to support data-driven business decisions through KPIs, summary tables, and analytical visualizations.
 
+📈 Key Performance Indicators (KPIs)
 
-\---
+KPI| Value
+Completed Orders| 61
+Shipped Orders| 14
+Cancelled Orders| 13
+Pending Orders| 12
+Total Orders| 100
 
+🔍 Key Insights
 
+1. Revenue vs. Profit by Category
 
-\## Project Overview
+- Electronics generates the highest revenue of 132,250 across 25 orders.
+- Software generates the highest total profit of 57,897 across 33 orders.
+- Software demonstrates stronger profitability due to higher unit margins.
 
+2. Regional Sales Performance
 
+- South Region Revenue: 85,140
+- North Region Revenue: 83,513
+- South and North regions together contribute approximately 65.4% of total revenue.
 
-This repository contains `sales\_data\_studio.xlsx`, organized into two core sheets:
+3. Order Fulfillment Analysis
 
+- Completed: 61%
+- Shipped: 14%
+- Cancelled: 13%
+- Pending: 12%
 
+Approximately 75% of orders are either completed or shipped, indicating strong order fulfillment performance.
 
-1\. \*\*`Data Studio`\*\* — Executive summary dashboard powered by live Excel formulas referencing the underlying transaction log. Displays high-level KPIs (Total Revenue, Total Profit, Total Orders, Units Sold, Average Order Value, and Overall Margin) alongside regional, category, and order status summaries.
+🗂️ Dataset Schema
 
-2\. \*\*`Sales Data`\*\* — Granular transactional dataset containing \*\*100 orders\*\* spanning \*\*January 5, 2026 – December 7, 2026\*\* across 4 regions, 4 product categories, 15 products, and 12 sales representatives.
+The dataset is stored in the "Sales Data" sheet.
 
+Column| Description
+"Order ID"| Unique identifier for each order
+"Order Date"| Date the order was placed
+"Region"| Sales territory (North, South, East, West)
+"Sales Rep"| Sales representative responsible for the order
+"Category"| Product category
+"Product"| Specific product sold
+"Quantity"| Number of units ordered
+"Unit Price"| Selling price per unit
+"Unit Cost"| Cost price per unit
+"Total Revenue"| Quantity × Unit Price
+"Total Cost"| Quantity × Unit Cost
+"Profit"| Total Revenue − Total Cost
+"Profit Margin"| Profit ÷ Total Revenue
+"Status"| Completed, Shipped, Cancelled, or Pending
 
+Dataset Details
 
-\---
+- Total Records: 100 Orders
+- Unique Sales Representatives: 12
+- Unique Products: 15
+- Product Categories: 4
+- Regions: 4
+- Date Range: January 5, 2026 – December 7, 2026
 
+🛠️ Tools & Technologies
 
+- Microsoft Excel — Data storage, calculations, and summary tables
+- Google Looker Studio (Data Studio) — Dashboard visualization and reporting
+- Data Analytics — KPI analysis, profitability analysis, and regional performance
+- GitHub — Project documentation and version control
 
-\## Key Metrics Summary
+📊 Dashboard Features
 
+- Executive Summary
+- Total Revenue Analysis
+- Profitability Analysis
+- Category-wise Sales Performance
+- Region-wise Revenue Analysis
+- Order Status Distribution
+- KPI Cards
+- Interactive Filters and Dropdowns
 
+🚀 How to Use
 
-\*Numbers below are derived directly from the 100 records in `Sales Data`.\*
+1. Clone or download this repository.
+2. Open "sales_data_studio.xlsx" in Microsoft Excel, LibreOffice Calc, or Google Sheets.
+3. Navigate to the "Data Studio" tab.
+4. Explore the executive summary and KPI cards.
+5. Navigate to the "Sales Data" tab to view the underlying dataset.
+6. Add or update records to recalculate the summary tables.
 
-
-
-| Metric | Value |
-
-| :--- | :--- |
-
-| \*\*Total Revenue\*\* | 258,492 |
-
-| \*\*Total Cost\*\* | 130,571 |
-
-| \*\*Total Profit\*\* | 127,921 |
-
-| \*\*Overall Profit Margin\*\* | 49.49% |
-
-| \*\*Total Orders\*\* | 100 |
-
-| \*\*Total Units Sold\*\* | 815 |
-
-| \*\*Average Order Value (AOV)\*\* | 2,584.92 |
-
-
-
-\### Performance by Region
-
-
-
-| Region | Orders | Revenue | Profit |
-
-| :--- | :---: | :---: | :---: |
-
-| \*\*South\*\* | 27 | 85,140 | 45,256 |
-
-| \*\*North\*\* | 25 | 83,513 | 33,276 |
-
-| \*\*West\*\* | 23 | 53,903 | 26,478 |
-
-| \*\*East\*\* | 25 | 35,936 | 22,911 |
-
-
-
-\### Performance by Category
-
-
-
-| Category | Orders | Revenue | Profit |
-
-| :--- | :---: | :---: | :---: |
-
-| \*\*Electronics\*\* | 25 | 132,250 | 46,495 |
-
-| \*\*Software\*\* | 33 | 75,312 | 57,897 |
-
-| \*\*Furniture\*\* | 22 | 42,655 | 19,535 |
-
-| \*\*Office Supplies\*\* | 20 | 8,275 | 3,994 |
-
-
-
-\### Order Status Breakdown
-
-
-
-\* \*\*Completed:\*\* 61
-
-\* \*\*Shipped:\*\* 14
-
-\* \*\*Cancelled:\*\* 13
-
-\* \*\*Pending:\*\* 12
-
-
-
-\---
-
-
-
-\## Key Insights
-
-
-
-\* \*\*Electronics drives revenue, Software drives profit:\*\* Electronics accounts for the highest share of revenue (132,250 across 25 orders), while Software generates the highest total profit (57,897 across 33 orders) due to higher unit margins.
-
-\* \*\*Strong regional performance in South and North:\*\* Together, the South (85,140) and North (83,513) regions contribute over 65% of total revenue.
-
-\* \*\*Order fulfillment:\*\* 75% of orders are either Completed (61%) or Shipped (14%), with 13% Cancelled and 12% Pending.
-
-
-
-\---
-
-
-
-\## Dataset Schema (`Sales Data`)
-
-
-
-| Column | Description |
-
-| :--- | :--- |
-
-| `Order ID` | Unique identifier for each order (e.g., `ORD-1048`) |
-
-| `Order Date` | Date the order was placed (`2026-01-05` to `2026-12-07`) |
-
-| `Region` | Geographic sales territory (`North`, `South`, `East`, `West`) |
-
-| `Sales Rep` | Name of the representative (12 unique reps) |
-
-| `Category` | Product category (`Electronics`, `Software`, `Furniture`, `Office Supplies`) |
-
-| `Product` | Specific product sold (15 unique products) |
-
-| `Quantity` | Number of units ordered |
-
-| `Unit Price` | Selling price per unit |
-
-| `Unit Cost` | Cost per unit |
-
-| `Total Revenue` | Calculated: `Quantity \* Unit Price` |
-
-| `Total Cost` | Calculated: `Quantity \* Unit Cost` |
-
-| `Profit` | Calculated: `Total Revenue - Total Cost` |
-
-| `Profit Margin` | Calculated: `Profit / Total Revenue` |
-
-| `Status` | Current order status (`Completed`, `Shipped`, `Cancelled`, `Pending`) |
-
-
-
-\---
-
-
-
-\## How to Use
-
-
-
-1\. Clone or download this repository.
-
-2\. Open `sales\_data\_studio.xlsx` in Microsoft Excel (or LibreOffice Calc / Google Sheets).
-
-3\. Navigate to the \*\*`Data Studio`\*\* tab to explore the executive summary and KPI cards.
-
-4\. Any updates or new entries added to \*\*`Sales Data`\*\* will dynamically recalculate the summary tables in \*\*`Data Studio`\*\*.
-
-
-
-\---
-
-
-
-\## Repository Structure
-
-
-
-```text
+📁 Repository Structure
 
 sales-data-studio/
+│
+├── sales_data_studio.xlsx
+│   ├── Sales Data
+│   └── Data Studio
+│
+└── README.md
 
-├── sales\_data\_studio.xlsx   # Main Excel workbook (Data Studio dashboard + 100-row dataset)
+🎯 Project Objectives
 
-└── README.md                # Project documentation
+- Analyze overall sales performance.
+- Identify revenue-generating product categories.
+- Evaluate profit margins and business profitability.
+- Compare regional sales performance.
+- Monitor order fulfillment and cancellation rates.
+- Develop practical data analytics and dashboarding skills.
 
+👨‍💻 Author
+
+Abhishek Balaji Madewar
+
+Flutter Developer | Data Analytics Enthusiast | AI/ML Enthusiast
+
+📌 Project Category
+
+Data Analytics | Sales Analytics | Business Intelligence | Dashboard Development
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star.
